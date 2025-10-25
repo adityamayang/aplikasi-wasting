@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>NutriGuard Heroes</title>
+    <style>
+        body { font-family: Arial; text-align: center; }
+        #game { width: 400px; margin: auto; }
+        button { margin: 10px; }
+    </style>
+</head>
+<body>
+    <h1>NutriGuard Heroes: Cegah Wasting!</h1>
+    <div id="game">
+        <p>Balita ini kelihatan kurus. Apa tanda wasting?</p>
+        <button onclick="checkAnswer('Kulit kering')">Kulit kering</button>
+        <button onclick="checkAnswer('Berat badan normal')">Berat badan normal</button>
+        <p id="result"></p>
+    </div>
+    <script>
+        function checkAnswer(choice) {
+            if (choice === 'Kulit kering') {
+                document.getElementById('result').innerHTML = 'Benar! Pencegahan: Beri ASI dan makanan bergizi. (Sumber: WHO)';
+            } else {
+                document.getElementById('result').innerHTML = 'Salah. Coba lagi!';
+            }
+        }
+    </script>
+</body>
+</html>
